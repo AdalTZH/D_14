@@ -1,0 +1,58 @@
+DATASET SELECTION · POWERPOINT COPILOT
+
+Open PPT.pptx. Paste each prompt below into PowerPoint Copilot in order. Paste the relevant source table with Prompt 3 or 4. The tables and source notes can also be copied into the README under “Datasets and sources.”
+
+PROMPT 1 — MAIN SLIDE
+
+Add one editable slide titled “What data answered each question?” after “Where did rents rise fastest?” Match the existing 16:9 deck’s typography and colours. Use three rows with columns “Question”, “Data we chose” and “What it let us do”. Use short phrases and a readable source footer.
+
+• Where did rents rise fastest? | HDB quarterly whole-flat rent medians | Rank changes by town and flat type. 82 comparable pairs over one year and 78 over five years, both ending Q3 2026.
+• What moved with rents? | HDB approvals and resale registrations, MOM employment, URA private rents | Check local turnover and resale trends. Compare national rent growth with employment and the wider rental market.
+• Where is best value for a young renter? | HDB rents, July 2026 public transport estimates, MOM income by age | Rank towns by monthly rent per person plus the value of commute time. Use S$3,792/month for the affordability comparison and derive the adjustable S$24/hour default.
+
+In speaker notes, explain source credibility. HDB publishes administrative data from approved applications and registered sales, with reporting rules. MOM’s employment figures come from administrative records and its income series from a documented labour-force survey. URA publishes the private rental index. The July 2026 timetable is a community-built feed with versioned methods and source attributions, including LTA DataMall. Put “Full links, access dates and terms in the appendix” in the footer. Keep the analytical figures as supplied.
+
+PROMPT 2 — QUALITY AND JOIN METHODS
+
+Add one editable appendix slide titled “How we checked and combined the data”. Match the existing deck. Use three compact rows headed “Scope and gap”, “How we matched it” and “What that means”.
+
+• Rent rankings | Compare published HDB medians for the same town and flat type at both Q3 endpoints. HDB omits medians below 20 transactions. Keep blanks missing. Thin markets have less coverage.
+• Rent growth and possible drivers | Match HDB and URA Q4-to-Q4 growth to MOM employment by calendar year, 2006–2025. Match local approval and resale summaries by quarter, town and flat type. National trends show association and cannot explain which towns workers rented in.
+• Best Value | Select one destination, then join Q3 2026 rents to July 2026 trip estimates by HDB town. The trips begin at town reference stations and model a typical weekday. Rankings depend on the destination and the renter’s actual travel.
+
+Add one short line under the rows, “Why these inputs? Private rents benchmark a different market. Approval counts capture completed rentals. Resale prices measure sales.” In speaker notes, explain that each was useful but could not replace HDB whole-flat medians or directly measure available rental supply. Time and flat characteristics can also vary within a town.
+
+Add these speaker notes. We standardized town and flat-type labels and cross-checked published medians against individual approvals grouped by quarter, town and flat type. At Q3 2026, 82 of 85 published groups were within S$50 of the approval-record median. Bukit Merah 5-room, Q1 2022, is flagged because the current cleaned file contains S$300 while 102 approval records and HDB’s Annex D support S$3,000. For the location model, join OneMap geocodes on block and street. Add typical floor area and lease start from resale registrations by town, flat type, block and street. These are proxies for the rental unit. For the commute table, we checked unique town–destination rows, finite times and coverage of towns with published rents. Travel estimates exclude the flat-to-reference-station leg, fares and campus shuttles. MOM income covers full-time employed residents aged 15–29, so the benchmark is illustrative for students, non-residents and part-time workers.
+
+PROMPT 3 — MARKET SOURCES
+
+Add one editable appendix slide titled “Data sources | Rental market and affordability”. Use the six rows below in a table with columns “Dataset and publisher”, “Use” and “Licence or terms”. Make dataset names clickable and link the licence labels. Add this date line under the table, “Source pages accessed 17 Dec 2026. Original extract dates unrecorded.” Use the date once for all six rows. Keep full links in speaker notes. Use the project’s source table as supplied.
+
+| Dataset and publisher | Use | Licence or terms |
+| --- | --- | --- |
+| [Median Rent by Town and Flat Type — HDB](https://data.gov.sg/datasets/d_23000a00c52996c55106084ed0339566/view) | Main whole-flat rent series and rankings | [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence) |
+| [Renting Out of Flats from Jan 2021 — HDB](https://data.gov.sg/datasets/d_c9f57187485a850908655db0e8cfe651/view) | Approval counts, validation and matched-block checks | [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence) |
+| [Resale Flat Prices from Jan 2017 — HDB](https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view) | Resale benchmark and flat size and lease proxies | [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence) |
+| [Annual Employment Change by Industry and Residential Status — MOM](https://stats.mom.gov.sg/publications/statistical-tables-employment/) | Annual resident and non-resident employment comparison | [MOM Terms of Use](https://www.mom.gov.sg/terms-of-use) |
+| [Private Residential Property Rental Index — URA](https://data.gov.sg/datasets/d_8e4c50283fb7052a391dfb746a05c853/view) | Whole-island non-landed rental benchmark | [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence) |
+| [Median Gross Monthly Income of Full-Time Employed Residents by Age — MOM](https://stats.mom.gov.sg/publications/statistical-tables-income/) | 2025 affordability benchmark and starting value of commute time | [MOM Terms of Use](https://www.mom.gov.sg/terms-of-use) |
+
+Add these supporting references to the slide notes with the same source-page access date.
+
+• HDB reporting rules and cross-checks. [Rental Statistics](https://www.hdb.gov.sg/managing-my-home/home-ownership/renting-out-a-flat-or-bedrooms/renting-out-a-flat/rental-statistics) and [Q1 2022 Annex D](https://www.hdb.gov.sg/-/media/hdb-pulse/news/2022/release-of-1st-quarter-2022-public-housing-data/Annex-D.pdf). [HDB Terms of Use](https://www.hdb.gov.sg/terms-of-use).
+• Market context. HDB’s [Q1 2026](https://www.hdb.gov.sg/sitecore/content/hdbinfoweb/home/hdb-pulse/news/2026/1q2026-rpi) and [Q3 2026](https://www.hdb.gov.sg/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply) releases and the [2023 HDB–URA joint release](https://www.hdb.gov.sg/hdb-pulse/news/2023/temporarily-relaxed-rental-occupany-cap). [HDB Terms of Use](https://www.hdb.gov.sg/terms-of-use). URA’s [Q4 2025](https://www.ura.gov.sg/news/media/pr26-05/) and [Q3 2026](https://www.ura.gov.sg/news/media/pr26-73/) releases. [URA Terms of Use](https://www.ura.gov.sg/terms-of-use/).
+
+PROMPT 4 — TRANSPORT, MAP AND POPULATION SOURCES
+
+Add one editable appendix slide titled “Data sources | Travel, maps and population”. Match the preceding source slide and use the same date line, “Source pages accessed 17 Dec 2026. Original extract dates unrecorded.” Hyperlink dataset names and terms. In speaker notes, add that the transit feed powers weekday commute estimates and MRT-stop locations. The map boundaries only draw the RentBabe map. The app maps URA planning areas to HDB town labels, including the 2019 Balestier polygon for Kallang/Whampoa. The SingStat chart uses all non-residents at end-June 2026. The MND figures describe open-market HDB tenants in June 2023. Keep the two populations distinct.
+
+| Dataset and publisher | Use | Licence or terms |
+| --- | --- | --- |
+| [Singapore GTFS v2026-07-12 — Vorld, using LTA DataMall and other documented sources](https://github.com/Vorld/singapore-gtfs/releases/tag/v2026-07-12) | Weekday commute estimates and MRT stop locations | [Feed notice lists provider terms, including Singapore Open Data Licence v1.0 for LTA inputs](https://github.com/Vorld/singapore-gtfs/blob/v2026-07-12/NOTICE.md) |
+| [HDB block locations — Singapore HDB Maps](https://github.com/ayaka14732/singapore-hdb-map/tree/08950a9eca3568eb8b488245cb6db4de0124d451/data) | Joins [HDB Property Information](https://data.gov.sg/datasets/d_17f5382f26140b1fdae0ba2ef6239d2f/view) to SLA OneMap coordinates for block-to-MRT distance | Singapore Open Data Licence v1.0 ([HDB](https://data.gov.sg/open-data-licence), [OneMap](https://www.onemap.gov.sg/legal/opendatalicence.html)) |
+| [Master Plan 2025 Planning Area Boundary (No Sea) — URA](https://data.gov.sg/datasets/d_2cc750190544007400b2cfd5d7f53209/view) | RentBabe map polygons | [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence) |
+| [Master Plan 2019 Subzone Boundary (No Sea) — URA](https://data.gov.sg/datasets/d_8594ae9ff96d0c708bc2af633048edfb/view) | Balestier polygon on the RentBabe map | [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence) |
+| [Share of Non-Resident Population by Pass Types — SingStat](https://data.gov.sg/datasets/d_94fd56bdb981f0f966cb487d8247bf1a/view) | Context for choosing workplace examples | [Singapore Open Data Licence v1.0](https://data.gov.sg/open-data-licence) |
+| [Written parliamentary answer on HDB tenants, 3 Aug 2023 — MND, via Open Hansard](https://openhansard.sg/reports/written-answer-14144) | Context for the employment hypothesis | [Parliament website terms](https://www.parliament.gov.sg/terms-of-use). Specific reuse licence to verify. |
+
+Add the following background references from the existing slide notes with the same source-page access date. [Foreign Workforce Numbers — MOM](https://www.mom.gov.sg/foreign-workforce-numbers), [MOM Terms of Use](https://www.mom.gov.sg/terms-of-use). [Population in Brief 2025 — National Population and Talent Division](https://www.population.gov.sg/media-centre/population-in-brief-2025-key-trends/), [NPTD Terms of Use](https://www.population.gov.sg/terms-of-use/). Keep the full source links in the notes and the source table’s primary hyperlinks visible on the slide.

@@ -5,7 +5,7 @@ import pandas as pd
 
 
 DATA = Path(__file__).resolve().parent / "data" / "cleaned"
-DEFAULT_HOURLY_VALUE = 12
+DEFAULT_HOURLY_VALUE = 24
 
 CAMPUS_STOPS = {
     "NUS — Kent Ridge": "16171",
@@ -79,10 +79,17 @@ def main():
     # Destination and number inputs follow the Streamlit workshop.
     with st.sidebar:
         st.header("RentBabe")
-        purpose = st.radio("Purpose", ["Tertiary study", "Work"])
+        purpose = st.radio("Purpose", ["Tertiary study", "Work", "Family"])
         if purpose == "Tertiary study":
             options = {**CAMPUS_STOPS, "Other tertiary campus (pin)": ""}
             selection = st.selectbox("Campus", list(options))
+        elif purpose == "Family":
+            reference_stops = trips.loc[trips["one_way_minutes"].eq(0)].drop_duplicates("town")
+            reference_stops = reference_stops.set_index(reference_stops["town"].str.title()).sort_index()
+            options = reference_stops["stop_id"].to_dict()
+            selection = st.selectbox("Town to visit", list(options))
+            station = reference_stops.loc[selection, "origin_station"]
+            st.caption(f"Trips end at {station}, the town reference station.")
         else:
             stop_options = dict(zip(stops["label"], stops["stop_id"]))
             options = {**WORK_STOPS, "Custom workplace (pin)": "", **stop_options}
@@ -104,7 +111,7 @@ def main():
         travel_days = st.number_input("Travel days per month", 0, 31, 20)
         hourly_value = st.number_input(
             "Value of time saved (S$/hour)", 0, 200, DEFAULT_HOURLY_VALUE,
-            help="How much extra rent per month would you pay to save one hour of travel? Use 0 for rent alone.",
+            help="The default uses S$3,792 per month over 160 working hours, rounded up from S$23.70. Use 0 for rent alone.",
         )
 
     ranking = rank_towns(rents, trips, stop_id, flat_type, renters, travel_days, hourly_value, extra_walk)
