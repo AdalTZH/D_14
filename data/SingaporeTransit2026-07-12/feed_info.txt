@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_version
+singapore-gtfs (built from primary data),https://github.com/Vorld/singapore-gtfs,en,2026-07-12
