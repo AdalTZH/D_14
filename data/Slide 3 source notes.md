@@ -1,0 +1,7 @@
+# Slide 3 data sources
+
+**Q1 2022 Bukit Merah 5-room.** The median monthly rent was corrected from S$300 to S$3,000 in `MedianRentByTownAndFlatType.csv` and `cleaned/rent_medians.csv` using HDB’s quarterly release. The correction leaves all 21 quarterly points in the plotted 5-room index unchanged. [HDB Q1 2022 Annex D](https://www.hdb.gov.sg/-/media/hdb-pulse/news/2022/release-of-1st-quarter-2022-public-housing-data/Annex-D.pdf)
+
+**Q4 2019 median rents.** The published CSV has two blocks labelled Q1 2020. The local CSV already had one block relabelled as Q4 2019, and some rents differed from HDB’s dedicated Q4 2019 table. The local source CSV now uses the HDB table for that quarter. Its published 3-, 4- and 5-room rents are reflected in `cleaned/historical_rents.csv`. For example, the Q4 2019 Bedok 5-room median is S$2,250 in the HDB table and was S$2,300 in the relabelled block. [HDB Rental Statistics, Year 2007–2019](https://www.hdb.gov.sg/business-partners/estate-agents-and-salespersons/guide-for-estate-agents-renting-a-flat/rental-statistics) · [Published CSV](https://data.gov.sg/datasets/d_23000a00c52996c55106084ed0339566/view)
+
+**Employment sensitivity.** The Spearman correlation between annual HDB rent growth and non-resident employment change is **+0.78** for 2006–2025 and **+0.86** after excluding the 2019 and 2020 observations. The relabelled portal values gave **+0.77** and **+0.86**, respectively.
