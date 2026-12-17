@@ -100,7 +100,7 @@ def main():
             extra_walk = distance.min() * 111 * 1.25 / 4.8 * 60
             st.write(f"Using {nearest['label']} plus about {extra_walk:.0f} min of walking.")
         flat_type = st.selectbox("Flat type", ["3-ROOM", "2-ROOM", "4-ROOM", "5-ROOM", "EXECUTIVE"])
-        renters = st.number_input("People splitting the rent", 1, 3, 2)
+        renters = st.number_input("People splitting the rent", min_value=1, value=2)
         travel_days = st.number_input("Travel days per month", 0, 31, 20)
         hourly_value = st.number_input(
             "Value of time saved (S$/hour)", 0, 200, DEFAULT_HOURLY_VALUE,
