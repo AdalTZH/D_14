@@ -69,8 +69,8 @@ def main():
     import altair as alt
     import streamlit as st
 
-    st.set_page_config(page_title="HDB Rental Value Finder", layout="wide")
-    st.title("Find an HDB rental for your commute")
+    st.set_page_config(page_title="CoheRent", layout="wide")
+    st.title("Get the Best Value Rental in a second")
     rents = pd.read_csv(DATA / "latest_rents.csv")
     trips = pd.read_csv(DATA / "commute_times.csv", dtype={"stop_id": str})
     stops = trips.drop_duplicates("stop_id").sort_values("stop_name").copy()
@@ -78,7 +78,7 @@ def main():
 
     # Destination and number inputs follow the Streamlit workshop.
     with st.sidebar:
-        st.header("RentBabe")
+        st.header("CoheRent")
         purpose = st.radio("Purpose", ["Tertiary study", "Work", "Family"])
         if purpose == "Tertiary study":
             options = {**CAMPUS_STOPS, "Other tertiary campus (pin)": ""}
@@ -88,8 +88,6 @@ def main():
             reference_stops = reference_stops.set_index(reference_stops["town"].str.title()).sort_index()
             options = reference_stops["stop_id"].to_dict()
             selection = st.selectbox("Town to visit", list(options))
-            station = reference_stops.loc[selection, "origin_station"]
-            st.caption(f"Trips end at {station}, the town reference station.")
         else:
             stop_options = dict(zip(stops["label"], stops["stop_id"]))
             options = {**WORK_STOPS, "Custom workplace (pin)": "", **stop_options}
